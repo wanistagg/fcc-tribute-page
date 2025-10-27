@@ -1,0 +1,273 @@
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0 auto;
+  background-color: rgb(209, 216, 255);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+div {
+  max-width: 85%;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+
+#title {
+  text-align: center;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 1.15em;
+  background-color: rgb(20, 35, 115);
+  color: #fff;
+  max-width: 100%;
+  padding: 10px 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: #000;
+  padding: 10px 15px;
+}
+
+nav > ul {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-inline-start: 0;
+  gap: 3.5px;
+  margin: 0 auto;
+  margin-block: 0;
+  height: 100%;
+  font-weight: bold;
+}
+
+nav > ul > li {
+  color: #dfdfe2;
+  margin: 0 0.2rem;
+  padding: 0.2rem;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(225, 128, 255);
+}
+
+a:hover {
+  color: rgb(240, 192, 255);
+}
+
+a:active {
+  color: rgb(189, 72, 225);
+}
+
+#img-div figcaption {
+  text-align: center;
+  font-size: 0.85em;
+}
+
+#image {
+  border: 5px solid #fff;
+  border-radius: 8px;
+  padding-bottom: 0;
+  margin-bottom: 6px;
+  max-width: 100%;
+}
+
+img {
+  display: block;
+  height: auto;
+  padding: 0 0 10px;
+}
+
+#ami-name {
+  color: rgb(255, 166, 190);
+}
+
+#yumi-name {
+  color: rgb(166, 236, 255);
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+h2 {
+  margin-top: 8px;
+}
+
+#who-div {
+  background-color: rgb(72, 89, 184);
+  border: none;
+  color: #fff;
+}
+
+#timeline-div {
+  background-color: rgb(146, 160, 240);
+}
+
+#timeline-div ul {
+  padding-left: 20px;
+}
+
+#albums-div {
+  background-color: rgb(72, 89, 184);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.album {
+  max-width: 80%;
+  text-align: center;
+  margin: 0 auto;
+  padding: 8px 0;
+}
+
+.album-jacket {
+  max-width: 85%;
+  border: 6px solid #fff;
+  border-radius: 8px;
+  padding-bottom: 0;
+  margin: 0 auto;
+}
+
+.album-title {
+  font-size: 1.2em;
+  background-color: rgb(20, 35, 115);
+  padding: 5px 0;
+  max-width: 85%;
+  margin: 15px auto;
+  border-radius: 8px;
+}
+
+#facts-div {
+  background-color: rgb(146, 160, 240);
+  margin-bottom: 30px;
+}
+
+#facts-div ul {
+  padding-left: 20px;
+}
+
+#ami-facts-heading {
+  background-color: rgb(235, 38, 84);
+  color: #fff;
+  padding: 10px 10px;
+  border-radius: 8px;
+}
+
+#yumi-facts-heading {
+  background-color: rgb(0, 68, 186);
+  color: #fff;
+  padding: 10px 10px;
+  border-radius: 8px;
+}
+
+#puffy-facts-heading {
+  background-color: rgb(20, 35, 115);;
+  color: #fff;
+  padding: 10px 10px;
+  border-radius: 8px;
+}
+
+#learnmore {
+  text-align: center;
+  padding: 30px 15px;
+  margin-bottom: 0;
+  background-color: rgb(20, 35, 115);
+  color: #fff;
+  font-size: 1.2em;
+}
+
+#links {
+  text-align: center;
+  padding: 30px 15px;
+  padding-top: 0;
+  margin: 0 auto;
+  background-color: rgb(20, 35, 115);
+  color: #fff;
+  font-size: 1.2em;
+}
+
+input {
+  width: 70%;
+  min-width: 210px;
+  max-width: 250px;
+  height: 2.5em;
+  border: 2.5px solid #fff;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#puffy-site-button {
+  background-color: rgb(94, 218, 255);
+}
+
+#puffy-site-button:hover {
+  background-color: rgb(170, 235, 255);
+}
+
+#puffy-site-button:active {
+  background-color: rgb(38, 175, 217);
+}
+
+#puffy-wikipedia-button {
+  background-color: rgb(225, 223, 223);
+}
+
+#puffy-wikipedia-button:hover {
+  background-color: #fff;
+}
+
+#puffy-wikipedia-button:active {
+  background-color: rgb(189, 189, 189);
+}
+
+#ami-instagram-button {
+  background-color: rgb(235, 38, 84);
+  color: #fff;
+}
+
+#ami-instagram-button:hover {
+  background-color: rgb(252, 90, 128);
+  color: #fff;
+}
+
+#ami-instagram-button:active {
+  background-color: rgb(196, 17, 59);
+  color: #fff;
+}
+
+#yumi-twitter-button {
+  background-color: rgb(0, 68, 186);
+  color: #fff;
+}
+
+#yumi-twitter-button:hover {
+  background-color: rgb(37, 107, 228);
+  color: #fff;
+}
+
+#yumi-twitter-button:active {
+  background-color: rgb(0, 55, 149);
+  color: #fff;
+}
+
+#made-by {
+  text-align: center;
+  padding: 15px 15px;
+  margin-top: 0;
+  margin-bottom: 0;
+  background-color: rgb(146, 160, 240);
+  color: #000;
+}
